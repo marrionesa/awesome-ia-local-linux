@@ -75,6 +75,8 @@ Capa de servicio: servidores dedicados, pasarelas y enlaces de lenguaje que expo
 - [llama-cpp-python](https://github.com/abetlen/llama-cpp-python) - Enlaces Python para llama.cpp con servidor web compatible con OpenAI; el pegamento clásico de muchos proyectos locales. (MIT) `[CUDA] [Vulkan] [CPU]`.
 > Nota: [Text Generation Inference](https://github.com/huggingface/text-generation-inference) (Apache-2.0), el servidor de inferencia de Hugging Face, fue **archivado por sus mantenedores** en 2026; sigue disponible como referencia histórica pero recomendamos evaluar los runtimes activos de la sección A.
 
+- [9RouterX](https://github.com/yanstd888/9routerx) - Pasarela LLM autoalojada en un único binario Go con panel web local (`127.0.0.1:20128`), traducción OpenAI/Anthropic/Gemini, failover automático y compresión reversible de contexto. (MIT) `[CPU]` · [Web](https://9routerx.yanstd.dev)
+
 ## C. Modelos abiertos
 
 Familias de modelos con pesos públicos. Distingue proveedor, repositorio oficial y condiciones de uso; el repositorio canónico de cada familia enlaza a las descargas.
