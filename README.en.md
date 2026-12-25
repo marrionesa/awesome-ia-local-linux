@@ -75,6 +75,8 @@ The serving layer: dedicated servers, gateways and language bindings that expose
 - [llama-cpp-python](https://github.com/abetlen/llama-cpp-python) - Python bindings for llama.cpp with an OpenAI-compatible web server; the classic glue of many local projects. (MIT) `[CUDA] [Vulkan] [CPU]`.
 > Note: [Text Generation Inference](https://github.com/huggingface/text-generation-inference) (Apache-2.0), Hugging Face's inference server, was **archived by its maintainers** in 2026; it remains available as a historical reference, but we recommend evaluating the active runtimes in section A.
 
+- [9RouterX](https://github.com/yanstd888/9routerx) - Single-binary Go self-hosted LLM gateway with embedded web dashboard (`127.0.0.1:20128`), OpenAI/Anthropic/Gemini translation, automatic failover and reversible context compression. (MIT) `[CPU]` · [Website](https://9routerx.yanstd.dev)
+
 ## C. Open Models
 
 Model families with public weights. Distinguishes provider, official repository and usage terms; each family's canonical repository links to the downloads.
